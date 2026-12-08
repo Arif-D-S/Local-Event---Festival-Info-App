@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Sample Harvest Festival",
+    "city": "Chennai",
+    "date": "2027-01-15",
+    "venue": "Community Ground",
+    "description": "Food stalls, folk dance and rangoli contests."
+  },
+  {
+    "id": 2,
+    "name": "Sample Food Fair",
+    "city": "Mysuru",
+    "date": "2027-02-06",
+    "venue": "Town Hall Lawn",
+    "description": "Local dishes from home cooks and small vendors."
+  },
+  {
+    "id": 3,
+    "name": "Sample Music Night",
+    "city": "Hyderabad",
+    "date": "2027-02-20",
+    "venue": "City Open Air Theatre",
+    "description": "An evening of performances by student bands."
+  }
+]
